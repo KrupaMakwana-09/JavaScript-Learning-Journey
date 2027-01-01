@@ -13,5 +13,31 @@
     <br>
     <p style="color: brown;"><b>Open the browser console to see the output.</b></p>
     <script src="first.js"></script>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <script>
+        function showMessage() {
+            alert("Hello Welcome to JavaScript");
+        }
+    </script>
+
+    <button onclick="size()">Change Size</button>
+    <p id="demo">Click the button to change the font size of this paragraph.</p>
+    <script>
+        function size() {
+            document.getElementById("demo").style.fontSize = "50px";
+        }
+    </script>
+
+    <p id="demo1">Change Text Color</p>
+
+    <button onclick="changeColor()">Click Me</button>
+    <script>
+        function changeColor() {
+            document.getElementById("demo1").style.color = "red";
+            document.getElementById("demo1").style.fontSize = "30px";
+        }   
+        </script>
 </body>
 </html>
