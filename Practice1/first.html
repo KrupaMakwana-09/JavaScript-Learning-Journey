@@ -1,19 +1,29 @@
 <html>
 <head>
-    <title>First js</title>
+    <title>First JS</title>
     <style>
         body {
-            background-color:bisque;
+            background-color: lightwhite;
         }
     </style>
 </head>
 <body>
-    <h1 style="text-align: center; color: blue;">First JavaScript Program</h1>
+
+    <h1 style="text-align: center; color: blue;">
+        First JavaScript Program
+    </h1>
+
     <p><b>JavaScript is a programming language used to make websites interactive and dynamic.</b></p>
+
     <br>
-    <p style="color: brown;"><b>Open the browser console to see the output.</b></p>
+
+    <p style="color: brown;">
+        <b>Open the browser console to see the output.</b>
+    </p>
+
     <script src="first.js"></script>
 
+    <!-- Alert Message -->
     <button onclick="showMessage()">Click Me</button>
 
     <script>
@@ -22,22 +32,56 @@
         }
     </script>
 
+    <!-- Change Font Size -->
     <button onclick="size()">Change Size</button>
-    <p id="demo">Click the button to change the font size of this paragraph.</p>
+
+    <p id="demo">
+        Click the button to change the font size of this paragraph.
+    </p>
+
     <script>
         function size() {
             document.getElementById("demo").style.fontSize = "50px";
         }
     </script>
 
+    <!-- Change Text Color -->
     <p id="demo1">Change Text Color</p>
 
     <button onclick="changeColor()">Click Me</button>
+
     <script>
         function changeColor() {
             document.getElementById("demo1").style.color = "red";
             document.getElementById("demo1").style.fontSize = "30px";
-        }   
-        </script>
+        }
+    </script>
+
+    <!-- Light Bulb ON and OFF -->
+    <h2>What Can JavaScript Do?</h2>
+
+    <p>JavaScript can change HTML attribute values.</p>
+
+    <p>In this case JavaScript changes the value of the
+        src (source) attribute of an image.</p>
+
+    <button onclick="turnOnBulb()">Turn on the light</button>
+
+    <img id="myImage" src="pic_bulboff.gif" width="100px">
+
+    <button onclick="turnOffBulb()">Turn off the light</button>
+
+    <script>
+        function turnOnBulb() {
+            document.getElementById("myImage").src = "pic_bulbon.gif";
+            document.getElementById("myImage").style.width = "200px";
+        }
+
+        function turnOffBulb() {
+            document.getElementById("myImage").src = "pic_bulboff.gif";
+            document.getElementById("myImage").style.width = "100px";
+        }
+    </script>
+
 </body>
 </html>
